@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/formalmethods/intrepid-roadmap/discussions
+    about: Ask a question or share an idea in the discussions.
+  - name: Documentation
+    url: https://formalmethods.github.io/intrepyd/
+    about: The user guide of intrepid and intrepyd.

@@ -1,0 +1,51 @@
+name: Feature request
+description: Ask for something intrepid does not do yet.
+labels: [feature-request, triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping us decide what to build. Please search the
+        existing issues and the roadmap first: if the feature is there, add a
+        👍 and a comment with your use case instead.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      multiple: true
+      options:
+        - intrepyd
+        - intrepid-vscode
+        - intrepid-studio
+        - intrepid-simulink
+        - intrepid-codegen
+        - intrepid-server
+        - I do not know
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What you are trying to do, and what stops you today.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: The solution you would like
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: What you do today instead, or other tools you use for it.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: |
+        Your domain, the standard you work under (for instance DO-178C,
+        ISO 26262, IEC 61508), the size of your models: anything that helps
+        us understand the need.

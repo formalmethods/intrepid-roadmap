@@ -1,0 +1,66 @@
+name: Bug report
+description: Something does not work as it should.
+labels: [bug, triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a problem. Please search the
+        existing issues first. For a security vulnerability, do not open an
+        issue: see SECURITY.md.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options:
+        - intrepyd
+        - intrepid-vscode
+        - intrepid-studio
+        - intrepid-simulink
+        - intrepid-codegen
+        - intrepid-server
+        - I do not know
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The version of the product (for intrepyd, `pip show intrepyd`).
+      placeholder: "1.12.2"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: "Ubuntu 24.04, Windows 11, macOS 15, ..."
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce it
+      description: |
+        The smallest model, script or requirements table that shows the
+        problem, and the steps. Do not share anything confidential.
+      render: text
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and messages
+      description: The error messages, the output, a stack trace.
+      render: text
