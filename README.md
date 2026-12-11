@@ -1,6 +1,6 @@
 # intrepid public roadmap
 
-✨ View the [intrepid roadmap board](https://github.com/orgs/formalmethods/projects/ROADMAP_PROJECT)
+✨ View the [intrepid roadmap board](https://github.com/orgs/formalmethods/projects/3)
 
 This repository is where you can learn what we are working on for intrepid,
 what stage it is in, and where you can tell us what you need: report a
